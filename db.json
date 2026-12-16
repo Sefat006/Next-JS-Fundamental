@@ -1,0 +1,522 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Wireless Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 89.99,
+      "stock": 24,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop",
+      "description": "Compact 75% wireless mechanical keyboard with hot-swappable tactile switches and dual Bluetooth/2.4GHz connectivity."
+    },
+    {
+      "id": "2",
+      "title": "Ergonomic Mesh Office Chair",
+      "category": "Furniture",
+      "price": 219.0,
+      "stock": 12,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1505843490538-513632de7161?w=600&auto=format&fit=crop",
+      "description": "Breathable mesh task chair featuring adjustable lumbar support, 3D armrests, and a smooth tilt mechanism."
+    },
+    {
+      "id": "3",
+      "title": "Stainless Steel Insulated Tumbler",
+      "category": "Kitchen",
+      "price": 24.5,
+      "stock": 58,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1577937927133-66ef06acdf18?w=600&auto=format&fit=crop",
+      "description": "Double-wall vacuum insulated 20 oz tumbler that keeps drinks hot for 8 hours or cold for 24 hours."
+    },
+    {
+      "id": "4",
+      "title": "Minimalist Canvas Daypack",
+      "category": "Accessories",
+      "price": 64.0,
+      "stock": 31,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop",
+      "description": "Water-resistant everyday backpack with a padded 15-inch laptop sleeve and hidden rear pocket."
+    },
+    {
+      "id": "5",
+      "title": "LED Desk Lamp with Wireless Charger",
+      "category": "Lighting",
+      "price": 49.99,
+      "stock": 19,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1534073828943-f801091bb18c?w=600&auto=format&fit=crop",
+      "description": "Dimmable study lamp with three color temperatures, touch controls, and a built-in Qi charging base."
+    }
+  ],
+
+
+  "books": [
+    {
+      "id": "bk-101",
+      "slug": "the-midnight-archive",
+      "title": "The Midnight Archive",
+      "subtitle": "A Novel of Lost Memories and Forgotten Cities",
+      "author": {
+        "id": "auth-01",
+        "name": "Elena Vance",
+        "bio": "Elena Vance is a speculative fiction author and former archivist based in Edinburgh. Her work explores memory, urban decay, and alternate histories.",
+        "nationality": "British"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
+      "thumbnailImage": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=300&q=60",
+      "shortSummary": "In a subterranean library beneath Prague, an archivist discovers books written about events that haven't happened yet.",
+      "fullDescription": "Beneath the cobblestone streets of Prague lies the Midnight Archive, a repository for manuscripts deemed too dangerous or impossible for the waking world. When junior archivist Julian Kovács catalogs a leather-bound ledger detailing his own disappearance three weeks in the future, he is drawn into a labyrinth of secret societies, erased timelines, and moral compromises. As the ink on the pages shifts with every decision he makes, Julian must decide whether to preserve history or rewrite it entirely.",
+      "genres": [
+        "Speculative Fiction",
+        "Mystery",
+        "Magical Realism"
+      ],
+      "tags": [
+        "Libraries",
+        "Time Manipulation",
+        "Prague",
+        "Secret Societies",
+        "Dark Academia"
+      ],
+      "rating": {
+        "average": 4.6,
+        "count": 14820,
+        "breakdown": {
+          "5": 9800,
+          "4": 3900,
+          "3": 820,
+          "2": 200,
+          "1": 100
+        }
+      },
+      "pricing": {
+        "currency": "USD",
+        "price": 18.99,
+        "discountPrice": 14.99,
+        "inStock": true,
+        "stockCount": 42
+      },
+      "publicationDetails": {
+        "publisher": "Aether Press",
+        "publishedDate": "2024-09-17",
+        "edition": "1st Hardcover Edition",
+        "language": "English",
+        "pages": 432,
+        "isbn10": "1958420194",
+        "isbn13": "978-1958420195",
+        "dimensions": "6.1 x 1.4 x 9.2 inches",
+        "weightGrams": 640
+      },
+      "formats": [
+        "Hardcover",
+        "Paperback",
+        "E-Book",
+        "Audiobook"
+      ],
+      "sampleExcerpt": "The dust in the third sub-basement did not settle; it hovered, suspended like static before a storm. Julian held his brass lantern higher, illuminating a spine with no title—only a date stamped in gold leaf: November 14th, next month.",
+      "awards": [
+        "Nebula Award Finalist 2024",
+        "Goodreads Choice Nominee"
+      ],
+      "reviews": [
+        {
+          "reviewId": "rev-901",
+          "user": "BookishNerd99",
+          "rating": 5,
+          "date": "2024-10-02",
+          "comment": "Atmospheric, haunting, and impossible to put down. The world-building feels tactile."
+        },
+        {
+          "reviewId": "rev-902",
+          "user": "Clara_Reads",
+          "rating": 4,
+          "date": "2024-10-15",
+          "comment": "Slow burn in the first hundred pages, but the final act completely blew me away."
+        }
+      ]
+    },
+    {
+      "id": "bk-102",
+      "slug": "silicon-harvest",
+      "title": "Silicon Harvest",
+      "subtitle": "How Agricultural AI and Autonomous Robotics Are Reshaping Global Food Systems",
+      "author": {
+        "id": "auth-02",
+        "name": "Dr. Marcus Thorne",
+        "bio": "Dr. Marcus Thorne is an agricultural economist and robotics researcher who advises international food security organizations.",
+        "nationality": "Canadian"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1589998059171-988d887df646?auto=format&fit=crop&w=800&q=80",
+      "thumbnailImage": "https://images.unsplash.com/photo-1589998059171-988d887df646?auto=format&fit=crop&w=300&q=60",
+      "shortSummary": "An investigative look into the automated farms, drone fleets, and algorithmic supply chains feeding a planet of ten billion.",
+      "fullDescription": "From laser-weeding rovers in California's Central Valley to vertical hydroponic towers in Singapore, agriculture is undergoing its most radical transformation since the Neolithic Revolution. Dr. Marcus Thorne travels across five continents to interview engineers, smallholder farmers, and policy makers caught in the crossfire of technological disruption. Silicon Harvest examines both the promise of climate-resilient abundance and the peril of algorithmic monopolies controlling the world's seed and soil data.",
+      "genres": [
+        "Non-Fiction",
+        "Technology",
+        "Economics",
+        "Environment"
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "Agriculture",
+        "Climate Change",
+        "Robotics",
+        "Future of Food"
+      ],
+      "rating": {
+        "average": 4.4,
+        "count": 3210,
+        "breakdown": {
+          "5": 1800,
+          "4": 1050,
+          "3": 270,
+          "2": 60,
+          "1": 30
+        }
+      },
+      "pricing": {
+        "currency": "USD",
+        "price": 28.00,
+        "discountPrice": null,
+        "inStock": true,
+        "stockCount": 19
+      },
+      "publicationDetails": {
+        "publisher": "Meridian Non-Fiction",
+        "publishedDate": "2025-02-11",
+        "edition": "1st Edition",
+        "language": "English",
+        "pages": 368,
+        "isbn10": "0593482112",
+        "isbn13": "978-0593482117",
+        "dimensions": "6.3 x 1.2 x 9.5 inches",
+        "weightGrams": 580
+      },
+      "formats": [
+        "Hardcover",
+        "E-Book",
+        "Audiobook"
+      ],
+      "sampleExcerpt": "At 3:00 AM in Salinas, there are no tractors idling and no floodlights blinding the horizon. Instead, forty solar-charged rovers glide silently between rows of romaine, firing millisecond pulses of thermal light at emerging weeds.",
+      "awards": [
+        "Financial Times Business Book Longlist 2025"
+      ],
+      "reviews": [
+        {
+          "reviewId": "rev-903",
+          "user": "AgriTechObserver",
+          "rating": 5,
+          "date": "2025-03-01",
+          "comment": "Balanced, deeply researched, and accessible even if you don't have an engineering background."
+        }
+      ]
+    },
+    {
+      "id": "bk-103",
+      "slug": "salt-and-starlight",
+      "title": "Salt & Starlight",
+      "subtitle": "Coastal Recipes and Maritime Folklore from the North Atlantic",
+      "author": {
+        "id": "auth-03",
+        "name": "Soren Lindqvist",
+        "bio": "Soren Lindqvist is a chef, forager, and food historian raised on the windswept islands of the Stockholm archipelago.",
+        "nationality": "Swedish"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80",
+      "thumbnailImage": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=300&q=60",
+      "shortSummary": "Over 95 seasonal seafood, hearth-bread, and preserved botanical recipes woven with tales of North Atlantic seafarers.",
+      "fullDescription": "More than a cookbook, Salt & Starlight is a culinary chronicle of life along the cold edges of the North Atlantic—spanning the Faroe Islands, coastal Norway, Newfoundland, and the Scottish Hebrides. Chef Soren Lindqvist pairs approachable, step-by-step recipes—such as juniper-smoked trout, sea-buckthorn tarts, and rye sourdough—with essays on lighthouse keepers, winter storm traditions, and sustainable foraging.",
+      "genres": [
+        "Cooking",
+        "Travel",
+        "History",
+        "Photography"
+      ],
+      "tags": [
+        "Nordic Cuisine",
+        "Seafood",
+        "Baking",
+        "Folklore",
+        "Coastal Living"
+      ],
+      "rating": {
+        "average": 4.8,
+        "count": 5640,
+        "breakdown": {
+          "5": 4700,
+          "4": 740,
+          "3": 140,
+          "2": 40,
+          "1": 20
+        }
+      },
+      "pricing": {
+        "currency": "USD",
+        "price": 40.00,
+        "discountPrice": 32.50,
+        "inStock": true,
+        "stockCount": 65
+      },
+      "publicationDetails": {
+        "publisher": "Hearth & Tide Books",
+        "publishedDate": "2023-11-07",
+        "edition": "Illustrated Hardcover",
+        "language": "English",
+        "pages": 312,
+        "isbn10": "1784885126",
+        "isbn13": "978-1784885120",
+        "dimensions": "8.2 x 1.3 x 10.5 inches",
+        "weightGrams": 1120
+      },
+      "formats": [
+        "Hardcover"
+      ],
+      "sampleExcerpt": "Before refrigeration, salt and wind were the twin architects of coastal survival. Even today, hanging cod on wooden racks under a crisp February gale yields a texture no modern kitchen can replicate.",
+      "awards": [
+        "James Beard Foundation Award Winner - International Cooking"
+      ],
+      "reviews": [
+        {
+          "reviewId": "rev-904",
+          "user": "HomeChef_Maya",
+          "rating": 5,
+          "date": "2024-01-12",
+          "comment": "The photography alone belongs in a gallery, and the cardamom-rye bread recipe is now a weekly staple in my house."
+        }
+      ]
+    },
+    {
+      "id": "bk-104",
+      "slug": "orbital-drift",
+      "title": "Orbital Drift",
+      "subtitle": "Book One of the Kepler Expanse",
+      "author": {
+        "id": "auth-04",
+        "name": "Tariq Al-Mansoor",
+        "bio": "Tariq Al-Mansoor is an aerospace systems engineer turned hard science fiction novelist.",
+        "nationality": "Jordanian"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=80",
+      "thumbnailImage": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=300&q=60",
+      "shortSummary": "A salvage crew in Saturn's rings uncovers a derelict colony ship broadcasting a distress signal in a dead Earth language.",
+      "fullDescription": "In 2284, humanity's outer-rim economy runs on ice-mining and orbital salvage. Captain Nadia Okafor and her five-person crew aboard the tugboat *Kestrel* scrape a living pulling decommissioned satellites out of Saturn's Cassini Division. When an unregistered megastructure drifts out of the rings emitting a modulated radio pulse in 21st-century Aramaic, Nadia's crew boards the vessel—only to find its fusion core still warm and its crew quarters sealed from the inside.",
+      "genres": [
+        "Science Fiction",
+        "Space Opera",
+        "Thriller"
+      ],
+      "tags": [
+        "Hard Sci-Fi",
+        "Space Salvage",
+        "Saturn",
+        "First Contact",
+        "Found Family"
+      ],
+      "rating": {
+        "average": 4.7,
+        "count": 21950,
+        "breakdown": {
+          "5": 16100,
+          "4": 4400,
+          "3": 1050,
+          "2": 250,
+          "1": 150
+        }
+      },
+      "pricing": {
+        "currency": "USD",
+        "price": 16.99,
+        "discountPrice": 12.99,
+        "inStock": true,
+        "stockCount": 110
+      },
+      "publicationDetails": {
+        "publisher": "Orbit Vanguard",
+        "publishedDate": "2024-05-14",
+        "edition": "Trade Paperback",
+        "language": "English",
+        "pages": 528,
+        "isbn10": "0316549827",
+        "isbn13": "978-0316549820",
+        "dimensions": "6.0 x 1.5 x 9.0 inches",
+        "weightGrams": 510
+      },
+      "formats": [
+        "Hardcover",
+        "Paperback",
+        "E-Book",
+        "Audiobook"
+      ],
+      "sampleExcerpt": "In zero-G, fear smells like ozone and recycled sweat. Nadia clipped her tether to the hull's corroded bulkhead and watched her suit's Geiger counter tick upward—slowly, rhythmically, like a heartbeat.",
+      "awards": [
+        "Hugo Award Nominee - Best Novel 2025",
+        "Arthur C. Clarke Shortlist"
+      ],
+      "reviews": [
+        {
+          "reviewId": "rev-905",
+          "user": "SciFiJunkie",
+          "rating": 5,
+          "date": "2024-06-20",
+          "comment": "The physics feel authentically gritty, and the tension inside the derelict ship rivals classic Alien."
+        }
+      ]
+    },
+    {
+      "id": "bk-105",
+      "slug": "the-quiet-architecture-of-habits",
+      "title": "The Quiet Architecture of Habits",
+      "subtitle": "Designing Frictionless Environments for Deep Focus and Creative Longevity",
+      "author": {
+        "id": "auth-05",
+        "name": "Nadia Srinivasan",
+        "bio": "Nadia Srinivasan is a cognitive behavioral researcher and organizational psychologist who studies attention restoration.",
+        "nationality": "Indian"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=800&q=80",
+      "thumbnailImage": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=300&q=60",
+      "shortSummary": "Why willpower fails in an attention economy—and how spatial, digital, and temporal cues shape consistent creative output.",
+      "fullDescription": "Drawing on twelve years of behavioral laboratory studies and interviews with architects, novelists, and software engineers, Nadia Srinivasan argues that sustainable discipline has little to do with grit. Instead, it relies on environmental cues and micro-rituals that lower the cognitive cost of starting. This practical guide offers actionable frameworks for restructuring workspaces, managing digital notifications, and building recovery cycles that prevent creative burnout.",
+      "genres": [
+        "Self-Help",
+        "Psychology",
+        "Productivity",
+        "Business"
+      ],
+      "tags": [
+        "Habits",
+        "Focus",
+        "Behavioral Science",
+        "Creativity",
+        "Mental Clarity"
+      ],
+      "rating": {
+        "average": 4.3,
+        "count": 8910,
+        "breakdown": {
+          "5": 4900,
+          "4": 2600,
+          "3": 980,
+          "2": 290,
+          "1": 140
+        }
+      },
+      "pricing": {
+        "currency": "USD",
+        "price": 24.99,
+        "discountPrice": 18.50,
+        "inStock": false,
+        "stockCount": 0
+      },
+      "publicationDetails": {
+        "publisher": "Northstar Insights",
+        "publishedDate": "2024-01-23",
+        "edition": "1st Edition",
+        "language": "English",
+        "pages": 288,
+        "isbn10": "0593714024",
+        "isbn13": "978-0593714027",
+        "dimensions": "5.8 x 1.0 x 8.6 inches",
+        "weightGrams": 430
+      },
+      "formats": [
+        "Hardcover",
+        "Paperback",
+        "E-Book",
+        "Audiobook"
+      ],
+      "sampleExcerpt": "Every object on your desk is a silent negotiation for your working memory. When you clear a surface before sleeping, you are not tidying—you are pre-allocating tomorrow's attention.",
+      "awards": [
+        "Next Big Idea Club Selection"
+      ],
+      "reviews": [
+        {
+          "reviewId": "rev-906",
+          "user": "MinimalistDev",
+          "rating": 4,
+          "date": "2024-04-08",
+          "comment": "Less preachy than most productivity books. The chapter on acoustic and visual triggers completely changed how I set up my home office."
+        }
+      ]
+    },
+    {
+      "id": "bk-106",
+      "slug": "ashes-of-the-ivory-throne",
+      "title": "Ashes of the Ivory Throne",
+      "subtitle": "Chronicles of the Shattered Reach, Volume I",
+      "author": {
+        "id": "auth-06",
+        "name": "Gideon Vance-Sterling",
+        "bio": "Gideon Vance-Sterling is an epic fantasy author and medieval weaponry enthusiast living in Wales.",
+        "nationality": "British"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1518744386442-2d48ac47a7eb?auto=format&fit=crop&w=800&q=80",
+      "thumbnailImage": "https://images.unsplash.com/photo-1518744386442-2d48ac47a7eb?auto=format&fit=crop&w=300&q=60",
+      "shortSummary": "When the high king dies without naming an heir, four rival duchies and an exiled alchemist race to claim an ancient rune-forged crown.",
+      "fullDescription": "For three centuries, the Ivory Throne bound the warring duchies of Valenreach through blood oaths and rune-magic. When King Aldric collapses during the Winter Solstice banquet, the wards protecting the capital shatter overnight. Told from five alternating perspectives—including a disgraced royal bodyguard, a blind cartographer, and a rebel alchemist—Ashes of the Ivory Throne weaves political intrigue, siege warfare, and hard-edged alchemy into a sweeping tale of collapsing empire.",
+      "genres": [
+        "Fantasy",
+        "Epic Fantasy",
+        "Adventure"
+      ],
+      "tags": [
+        "Political Intrigue",
+        "Alchemy",
+        "Multiple POV",
+        "Warfare",
+        "Series Starter"
+      ],
+      "rating": {
+        "average": 4.7,
+        "count": 34200,
+        "breakdown": {
+          "5": 25400,
+          "4": 6800,
+          "3": 1400,
+          "2": 400,
+          "1": 200
+        }
+      },
+      "pricing": {
+        "currency": "USD",
+        "price": 29.99,
+        "discountPrice": 21.99,
+        "inStock": true,
+        "stockCount": 84
+      },
+      "publicationDetails": {
+        "publisher": "Wyrmwood Fantasy",
+        "publishedDate": "2023-08-29",
+        "edition": "Collector's Hardcover with Map Endpapers",
+        "language": "English",
+        "pages": 784,
+        "isbn10": "1250884314",
+        "isbn13": "978-1250884312",
+        "dimensions": "6.4 x 2.2 x 9.5 inches",
+        "weightGrams": 980
+      },
+      "formats": [
+        "Hardcover",
+        "Paperback",
+        "E-Book",
+        "Audiobook"
+      ],
+      "sampleExcerpt": "The crown did not melt in the brazier; it wept mercury, hissing against the iron grate as the old treaties burned to ash in the council chamber.",
+      "awards": [
+        "British Fantasy Award Nominee 2024"
+      ],
+      "reviews": [
+        {
+          "reviewId": "rev-907",
+          "user": "DragonRider42",
+          "rating": 5,
+          "date": "2023-09-18",
+          "comment": "780 pages and not a single wasted chapter. The magic system has real consequences."
+        }
+      ]
+    }
+  ]
+}
