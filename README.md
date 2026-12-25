@@ -131,6 +131,36 @@ All data fetching in this project is done inside **Server Components** using `as
   - Fetches from `https://jsonplaceholder.typicode.com/posts` using `getPosts()`.
   - Displays `userId`, `id`, `title`, `body`, and a `Details` link (`/posts/${post.id}`).
 
+### 3. Caching in `fetch()` (Next.js Data Fetching)
+
+Next.js-এ `fetch()` ব্যবহার করার সময় ৩ ভাবে caching control করা যায়:
+
+1. **Force Cache (`cache: "force-cache"`):**
+   - ডেটা একবার fetch করে cache করে রাখে (Static Data)। বারবার API call হয় না।
+   - এই প্রজেক্টে `src/app/products/page.jsx`-এ ব্যবহার করা হয়েছে:
+     ```js
+     const res = await fetch("http://localhost:5000/products", {
+       cache: "force-cache",
+     });
+     ```
+
+2. **No Store (`cache: "no-store"`):**
+   - কোনো ডেটা cache করে না। প্রতিবার page load হলে server থেকে নতুন (fresh) ডেটা fetch করে (Dynamic Data)।
+   - এই প্রজেক্টে `src/app/books/[bookId]/page.jsx`-এ ব্যবহার করা হয়েছে:
+     ```js
+     const res = await fetch(`http://localhost:5000/books/${bookId}`, {
+       cache: "no-store",
+     });
+     ```
+
+3. **Time-based Revalidation (`next: { revalidate: seconds }`):**
+   - নির্দিষ্ট সময় (যেমন `60` সেকেন্ড) পর পর cache আপডেট করে নতুন ডেটা আনে:
+     ```js
+     const res = await fetch("http://localhost:5000/books", {
+       next: { revalidate: 60 },
+     });
+     ```
+
 ## How to Run Locally
 
 1. **Install dependencies:**
